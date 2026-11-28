@@ -32,6 +32,8 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+# 値が空のひな形だけは保存する（鍵は入れないこと）
+!.env.example
 
 # vercel
 .vercel
